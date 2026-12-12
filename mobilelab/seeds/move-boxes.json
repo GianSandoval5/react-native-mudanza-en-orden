@@ -1,0 +1,23 @@
+[
+  {
+    "id": "demo-cocina-01",
+    "label": "Cocina 01",
+    "room": "kitchen",
+    "status": "open",
+    "destination": "Estante alto",
+    "createdAt": "2026-12-12T12:00:00.000Z",
+    "items": [
+      { "id": "demo-item-1", "name": "6 tazas sintéticas", "packed": true, "fragile": true },
+      { "id": "demo-item-2", "name": "Cafetera de demostración", "packed": false, "fragile": true }
+    ]
+  },
+  {
+    "id": "demo-oficina-01",
+    "label": "Oficina 01",
+    "room": "office",
+    "status": "sealed",
+    "destination": "Escritorio",
+    "createdAt": "2026-12-11T12:00:00.000Z",
+    "items": [{ "id": "demo-item-3", "name": "Libros de muestra", "packed": true, "fragile": false }]
+  }
+]

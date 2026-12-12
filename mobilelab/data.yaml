@@ -1,0 +1,10 @@
+schema_version: 1
+resources:
+  move-boxes:
+    path: /api/move-boxes
+    id: id
+    seed: seeds/move-boxes.json
+  move-tasks:
+    path: /api/move-tasks
+    id: id
+    seed: seeds/move-tasks.json

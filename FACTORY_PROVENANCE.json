@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "owner": "GianSandoval5",
+  "request": {
+    "framework": "react-native",
+    "repo_name": "react-native-mudanza-en-orden",
+    "app_name": "mudanza_en_orden",
+    "project_dir": "projects/mudanza-en-orden",
+    "description": "Organiza cajas, objetos fr\u00e1giles y tareas de mudanza con Expo y MobileLab SQLite."
+  },
+  "source_sha": "dc4714a6dc68991eed35a91e8ff6d20e0c547a9c",
+  "run_url": "https://github.com/GianSandoval5/mobile-ai-factory/actions/runs/48982343376",
+  "sdk": {
+    "node": "v22.23.5",
+    "packages": {
+      "expo": "~58.1.1",
+      "expo-status-bar": "~58.0.0",
+      "react": "19.3.0",
+      "react-native": "0.88.2",
+      "react-native-safe-area-context": "~5.11.1"
+    }
+  },
+  "tests_passed": 12,
+  "coverage_lines": {
+    "hit": 146,
+    "found": 218
+  },
+  "analysis": "passed",
+  "build": {
+    "kind": "expo-android-bundle",
+    "status": "passed"
+  },
+  "dependency_audit": {
+    "provider": "npm audit",
+    "scope": "production",
+    "vulnerabilities": {
+      "info": 0,
+      "low": 0,
+      "moderate": 3,
+      "high": 0,
+      "critical": 0,
+      "total": 3
+    }
+  },
+  "source_digest": "3ba55ed89934ce3f62b585b19e88a244315cbf6bf9e2a5146e084a1abc57dcfb"
+}

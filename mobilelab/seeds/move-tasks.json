@@ -1,0 +1,5 @@
+[
+  { "id": "demo-task-1", "title": "Confirmar transporte de demostración", "moment": "before", "dueDate": "2026-12-13T14:00:00.000Z", "completed": false, "note": "Dato sintético" },
+  { "id": "demo-task-2", "title": "Fotografiar medidores de muestra", "moment": "movingDay", "dueDate": "2026-12-14T14:00:00.000Z", "completed": false, "note": "No usar información real" },
+  { "id": "demo-task-3", "title": "Revisar cajas entregadas", "moment": "after", "dueDate": "2026-12-15T14:00:00.000Z", "completed": false, "note": "Dato sintético" }
+]
